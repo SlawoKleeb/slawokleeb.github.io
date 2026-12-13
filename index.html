@@ -1,202 +1,30 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Slawo Kleeb | ITSM Architect & Automation Specialist</title>
-  <meta
-    name="description"
-    content="Slawo Kleeb helps organizations improve operational decision-making through automation, integration, and data architecture."
-  />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
-    rel="stylesheet"
-  />
-  <link rel="stylesheet" href="styles.css" />
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Slawo Kleeb | Data analysis, automation and legacy systems</title>
+<meta name="description" content="Slawo Kleeb, Switzerland-based physicist and developer. I investigate reporting discrepancies, recover business rules and automate recurring work.">
+<link rel="stylesheet" href="styles.css">
+<script src="site.js" defer></script>
 </head>
 <body>
-  <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand" href="index.html">Slawo Kleeb</a>
-      <nav class="nav" aria-label="Main navigation">
-        <a href="index.html">Home</a>
-        <a href="capabilities.html">Capabilities</a>
-        <a href="case-studies.html">Case Studies</a>
-        <a href="architecture.html">Architecture</a>
-        <a href="about.html">About</a>
-        <a href="contact.html">Contact</a>
-      </nav>
-    </div>
-  </header>
+<header>
+<a class="brand" href="index.html"><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="0" y="0" width="40" height="40" rx="6" fill="#132d38"/><path d="M6 28L16 12L25 28M17 28L27 12L35 28" stroke="#faf9f4" stroke-width="2.3" fill="none"/><circle cx="27" cy="12" r="4" fill="#ff7547"/></svg>Slawo Kleeb</a>
+<button type="button" aria-controls="links" aria-expanded="false">Menu</button>
+<nav id="links" aria-label="Main"><a href="index.html" aria-current="page">Home</a><a href="capabilities.html">What I Solve</a><a href="case-studies.html">Selected Projects</a><a href="architecture.html">How I Work</a><a href="about.html">My Story</a><a href="contact.html">Contact</a></nav>
+</header>
+<main>
 
-  <main>
-    <section class="hero">
-      <div class="container hero-grid">
-        <div>
-          <div class="eyebrow">ITSM Architecture · Automation · Operational Analytics</div>
-          <h1>Designing automation and data architectures for reliable operational decision-making.</h1>
-          <p class="hero-subtitle">
-            I help organizations structure operational data flows, automate repetitive processes,
-            and build integration patterns that improve reliability, transparency, and efficiency.
-          </p>
-          <div class="button-row">
-            <a class="btn btn-primary" href="capabilities.html">View Capabilities</a>
-            <a class="btn btn-secondary" href="case-studies.html">View Case Studies</a>
-          </div>
-        </div>
-
-        <aside class="hero-card">
-          <h3>Core Focus</h3>
-          <ul>
-            <li>API-based integration and data pipeline design</li>
-            <li>Operational analytics for ITSM and service environments</li>
-            <li>Automation frameworks that reduce manual effort</li>
-            <li>Architecture thinking with hands-on implementation</li>
-          </ul>
-        </aside>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="container">
-        <div class="section-header">
-          <h2>Capabilities Overview</h2>
-          <p>
-            The website is structured to support proposals and consulting discussions:
-            clear capabilities, practical evidence, and architectural perspective.
-          </p>
-        </div>
-
-        <div class="grid grid-4">
-          <article class="card">
-            <h3>Automation & Integration</h3>
-            <p>
-              Design and implementation of API-driven integrations and automated workflows
-              that improve consistency and reduce manual processing.
-            </p>
-            <div class="meta"><a href="capabilities.html">Explore capability →</a></div>
-          </article>
-
-          <article class="card">
-            <h3>Operational Data Analytics</h3>
-            <p>
-              Structuring and analyzing operational data to support KPI reporting,
-              service insights, and data-driven decision-making.
-            </p>
-            <div class="meta"><a href="capabilities.html">Explore capability →</a></div>
-          </article>
-
-          <article class="card">
-            <h3>Case-Based Delivery</h3>
-            <p>
-              Practical project examples built around problem, solution, technology,
-              and measurable operational outcomes.
-            </p>
-            <div class="meta"><a href="case-studies.html">View examples →</a></div>
-          </article>
-
-          <article class="card">
-            <h3>Architecture Perspective</h3>
-            <p>
-              System-level thinking focused on data flow design, interface strategy,
-              and automation readiness across operational platforms.
-            </p>
-            <div class="meta"><a href="architecture.html">See architecture focus →</a></div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="container">
-        <div class="section-header">
-          <h2>Selected Case Study Highlights</h2>
-          <p>
-            A proposal site needs proof, not just claims. These examples preview the kinds of
-            engagements and outcomes this profile is built around.
-          </p>
-        </div>
-
-        <div class="grid grid-3">
-          <article class="card">
-            <h3>Automated Reporting Pipeline</h3>
-            <p>
-              Replaced repetitive manual reporting with an API-based process for extracting,
-              preparing, and delivering operational data in a structured format.
-            </p>
-            <div class="meta">Outcome: reduced manual reporting effort</div>
-          </article>
-
-          <article class="card">
-            <h3>Integration Framework Design</h3>
-            <p>
-              Established reusable integration logic for consistent system-to-system communication,
-              cleaner data exchange, and more maintainable interface handling.
-            </p>
-            <div class="meta">Outcome: improved integration consistency</div>
-          </article>
-
-          <article class="card">
-            <h3>Operational KPI Analysis</h3>
-            <p>
-              Structured incident and service data into decision-ready analytics to support trend
-              visibility, reporting quality, and operational review processes.
-            </p>
-            <div class="meta">Outcome: clearer performance transparency</div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="container split">
-        <div>
-          <div class="section-header">
-            <h2>Professional Positioning</h2>
-            <p>
-              This profile sits between technical implementation and architectural design.
-              The focus is not just on building scripts or dashboards, but on creating reliable
-              operational structures that support better decisions.
-            </p>
-          </div>
-        </div>
-
-        <div class="focus-box">
-          <strong>Positioning statement</strong>
-          <p>
-            Bridging operational systems, data, and automation with a consulting-oriented,
-            architecture-aware approach that is suitable for proposals, pitches, and project discussions.
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="container">
-        <div class="section-header">
-          <h2>Next Step</h2>
-          <p>
-            Use this site as a structured capability profile in proposals and client conversations.
-            The detailed pages expand each area with practical depth.
-          </p>
-        </div>
-        <div class="button-row">
-          <a class="btn btn-primary" href="case-studies.html">Go to Case Studies</a>
-          <a class="btn btn-secondary" href="contact.html">Contact</a>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="container footer-row">
-      <div>© 2026 Slawo Kleeb</div>
-      <div>
-        <a href="https://github.com/SlawoKleeb" target="_blank" rel="noopener noreferrer">GitHub</a>
-      </div>
-    </div>
-  </footer>
-</body>
-</html>
+<section class="hero">
+<div><span class="tag">Independent consultant · Switzerland</span>
+<h1>I solve <em>complex problems</em> in data, software and business processes.</h1>
+<p class="lead">Especially when nobody is quite sure how the existing system works.</p>
+<div class="actions"><a class="button" href="case-studies.html">Explore my work →</a><a href="contact.html">Discuss a problem →</a></div></div>
+<figure><canvas role="img" aria-label="An illustrative landscape of signal traces with the highest peak marked">Illustration of a peak in a signal.</canvas>
+<figcaption class="caption"><span>Fig. 01</span>Signal landscape · simulation</figcaption></figure></section>
+<section class="split"><div><span class="tag">About me</span><h2>Hi, I’m Slawo.</h2></div><div><p class="lead">I’m a physicist, analyst and software developer. I like the moment when two systems disagree. It gives me a place to start.</p><p>I’ve worked in semiconductor manufacturing, banking, insurance and enterprise IT. These days I spend much of my time tracing how a number got into a report and building tools that let others check it for themselves.</p><a href="about.html">Read my story →</a></div></section>
+<article id="01"><div><span class="tag">01 / Investigation</span><h3>One purchase order. Twelve times the value.</h3></div><div><p>The new report disagreed with the old one. Reproducing the old total would have carried a calculation error into the new system.</p><a href="case-studies.html#orders">Try the example →</a></div></article><article id="02"><div><span class="tag">02 / Automation</span><h3>Which backlog items need another look?</h3></div><div><p>A local review tool makes changes between Jira extracts visible, including watched issues that disappear from the latest query.</p><a href="case-studies.html#jira">Explore the backlog tool →</a></div></article><section class="end"><span class="tag">Get in touch</span><a href="contact.html">What are you trying to figure out? →</a></section>
+</main>
+<footer><span>Slawo Kleeb · Switzerland</span><a href="mailto:slawomir.kleeb@gmail.com">Email →</a><a href="https://github.com/SlawoKleeb">GitHub →</a><a href="https://www.linkedin.com/in/slawokleeb">LinkedIn →</a></footer>
+</body></html>
