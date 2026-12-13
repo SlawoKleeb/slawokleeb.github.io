@@ -1,0 +1,38 @@
+[hidden]{display:none!important}
+html{scroll-behavior:smooth}
+figure img{width:100%;display:block;object-fit:cover;border-radius:4px}
+figcaption{font-size:13px;line-height:1.45;color:#486067;margin-top:11px}
+figcaption b{color:var(--red);font-size:11px;letter-spacing:.1em;text-transform:uppercase;margin-right:8px}
+.portrait img{aspect-ratio:1.22;object-position:50% 20%}
+.portrait{max-width:410px;margin:0}
+.profile,.chapter{display:grid;grid-template-columns:42fr 58fr;gap:7%;align-items:center;padding:clamp(38px,5vw,74px) 0}
+.chapter{grid-template-columns:1fr 1fr}
+.chapter h1{font-size:clamp(46px,5.3vw,82px);max-width:12ch}
+.chapter h2{max-width:18ch;text-wrap:balance}
+.chapter p{max-width:54ch}
+.chapter .sim img{aspect-ratio:1.02;object-position:50% 21%}
+.chapter .first img{aspect-ratio:1.18}
+.note{font:italic 1.3em/1.4 Georgia,serif;color:var(--red)}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:3%;padding:0 0 52px}
+.pair img{aspect-ratio:1.5}
+@media(max-width:800px){.chapter,.profile,.pair{grid-template-columns:1fr;gap:24px}.chapter>figure{order:2}.portrait{max-width:100%}.chapter h1{max-width:16ch}.pair{padding-bottom:36px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+.contents{display:grid;grid-template-columns:repeat(3,1fr);gap:12px 3%;padding:26px 0;border-bottom:1px solid var(--line)}
+.contents a{text-decoration:none;font-size:15px;padding:5px 0}
+.contents b{font: bold 13px monospace;color:var(--red);margin-right:12px}
+#story article{padding:clamp(36px,5vw,80px) 0}
+#story h2{text-wrap:balance}
+.opening h1{max-width:13ch}
+.finish{padding:7% 0}
+.finish blockquote{font-size:clamp(32px,3.8vw,58px);max-width:35ch;line-height:1.15;margin-bottom:40px}
+details{background:var(--soft);padding:18px 4%}
+summary{cursor:pointer;font-weight:600}
+details[open] summary{margin-bottom:16px}
+details p{font-size:16px}
+table{width:100%;font-size:clamp(11px,1.4vw,16px);border-collapse:collapse;text-align:left;margin-bottom:10px}
+caption{text-align:left;margin-bottom:10px;font-weight:bold}
+td,th{padding:8px 0;border-top:1px solid #bcc6c4}
+#story [id]{scroll-margin-top:14px}
+@media(max-width:880px){.contents{grid-template-columns:1fr 1fr}}
+@media(max-width:610px){.contents{grid-template-columns:1fr;gap:4px}.opening h1{font-size:clamp(40px,11.8vw,58px)}.finish{padding:45px 0}.finish .actions{flex-wrap:wrap}table{font-size:clamp(10px,2.9vw,15px)}}
